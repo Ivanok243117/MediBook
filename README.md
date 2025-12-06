@@ -1,16 +1,25 @@
-# React + Vite
+# MediBook 🩺
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sistema de reservas médicas desarrollado con **React + Vite**, simulando funcionalidades reales como autenticación, reserva de citas, notificaciones y estadísticas.
 
-Currently, two official plugins are available:
+## 🚀 Características
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Registro e inicio de sesión de pacientes
+- Panel de administrador con estadísticas y notificaciones
+- Reserva y cancelación de citas por especialidad y horario
+- Persistencia de datos con `localStorage`
+- Flujo completo simulado sin backend
 
-## React Compiler
+## 🛠️ Instalación
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+git clone git@github.com:Ivanok243117/MediBook.git
+cd MediBook
+npm install
+npm run dev
 
-## Expanding the ESLint configuration
+Usuarios de prueba
+Admin: Email: admin@medibook.com 
+Contraseña: admin
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Paciente: Regístrate con cualquier correo y contraseña
